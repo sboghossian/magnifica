@@ -99,23 +99,27 @@ summarization; internal dev ergonomics with no third-party dignity at stake.
 
 ## Source
 
-`sources/magnifica-humanitas.md` — the full official English text of the
-encyclical, scraped from the Vatican on the day this skill was published.
+This repository does **not** redistribute the text of the encyclical
+(© Libreria Editrice Vaticana). To ground the skill locally, fetch it
+with:
 
-Original URL:
+```bash
+./scripts/fetch-source.sh
+```
+
+That writes `sources/magnifica-humanitas.md` (gitignored) from the
+Vatican URL:
+
 <https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html>
 
 When the skill cites a paragraph, those paragraph numbers refer to the
-Vatican-published numbering in the source file.
+Vatican-published numbering.
 
 ## License
 
-AGPL-3.0 — copyleft so derivative skills stay public. The text of the
-encyclical itself is © Libreria Editrice Vaticana; this repository
-includes a copy of the official English translation as source material for
-the skill's grounding under fair-use / fair-dealing principles. If
-Libreria Editrice Vaticana objects, the source file will be replaced with
-a fetch-from-Vatican step.
+AGPL-3.0 — copyleft, so derivative skills stay public. The encyclical
+text itself is © Libreria Editrice Vaticana and is fetched on demand, not
+redistributed here.
 
 ## Author
 

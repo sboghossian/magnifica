@@ -3,3 +3,4 @@ node_modules/
 .codegraph/
 .firecrawl/
 *.log
+sources/magnifica-humanitas.md

@@ -238,9 +238,14 @@ Then end with a verdict in **Leo XIV's voice**, one of:
 
 ## Source
 
-Full encyclical: `sources/magnifica-humanitas.md` (Vatican-published
-English text, 15 May 2026). Citations above use paragraph numbers from the
-official Vatican document.
+Full encyclical lives at the Vatican URL:
+<https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html>
+
+To ground this skill against the source locally, run
+`./scripts/fetch-source.sh` from the repo root — that writes
+`sources/magnifica-humanitas.md` (gitignored, © Libreria Editrice
+Vaticana, not redistributed). Citations above use the Vatican-published
+paragraph numbering.
 
 When in doubt about the source's actual position on a given case, quote
 the paragraph directly — do not invent a Leonine ruling the document does
